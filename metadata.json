@@ -1,0 +1,8 @@
+{
+  "title": "Condensar Contenido Skill",
+  "summary": "100% programmatic skill for transcribing audio/video and extracting full text from documents (PDF, DOCX, PPTX, XLSX) into .md files. No LLM tokens used, preserves original content without summarization.",
+  "createdAt": "2026-04-23T14:35:00Z",
+  "references": [
+    "c:\\Users\\pc\\.claude\\skills\\condensar-contenido"
+  ]
+}
